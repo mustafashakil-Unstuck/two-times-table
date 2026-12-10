@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Always light, whatever the viewer's or the host page's colour theme. */
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #fff;
+  color: #000;
+}
