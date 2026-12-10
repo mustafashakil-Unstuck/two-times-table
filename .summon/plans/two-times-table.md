@@ -1,5 +1,5 @@
 ---
-status: pending
+status: implemented
 title: 2 Times Table page
 ---
 
